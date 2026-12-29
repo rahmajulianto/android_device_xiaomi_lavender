@@ -45,3 +45,13 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BUILD_HOSTNAME="c3-miui-ota-bd12.bj" \
     PRIVATE_BUILD_DESC="lavender-user 10 QKQ1.190910.002 V12.5.3.0.QFGMIXM release-keys" \
     BUILD_FINGERPRINT="xiaomi/lavender/lavender:10/QKQ1.190910.002/V12.5.3.0.QFGMIXM:user/release-keys"
+
+PRODUCT_PACKAGES += StealthLocation
+
+PRODUCT_PACKAGES += \
+    StealthProfiles \
+    libandroid_prop_compat \
+    sys_cfg_ctl \
+    sys_cfg_sync \
+    privapp-permissions-stealth.xml \
+    stealth_devices.db

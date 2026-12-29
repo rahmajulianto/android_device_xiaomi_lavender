@@ -69,7 +69,7 @@ VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 # Inherit the proprietary files
 -include vendor/xiaomi/lavender/BoardConfigVendor.mk
 
-CLANG_PREBUILTS := /serverhive3/labubuwashere1/nusantara-lavender-a10/prebuilts/clang/host/linux-x86/clang-r353983d
+CLANG_PREBUILTS := /serverhive4/labubuwashere/nad10/prebuilts/clang/host/linux-x86/clang-r353983d
 
 TARGET_KERNEL_ADDITIONAL_FLAGS += KCFLAGS="-gdwarf-4 -Wno-unused-but-set-variable -Wno-error -Wno-strict-prototypes -Wno-unknown-warning-option -Wno-unused-const-variable -Wno-array-bounds -Wno-shift-overflow"
 
