@@ -53,5 +53,6 @@ PRODUCT_PACKAGES += \
     libandroid_prop_compat \
     sys_cfg_ctl \
     sys_cfg_sync \
+    sys_fs_ctl \
     privapp-permissions-stealth.xml \
     stealth_devices.db
