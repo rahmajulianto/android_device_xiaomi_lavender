@@ -71,6 +71,7 @@ VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 
 CLANG_PREBUILTS := $(shell pwd)/prebuilts/clang/host/linux-x86/clang-r353983d
 
+TARGET_KERNEL_ADDITIONAL_FLAGS += KBUILD_BUILD_USER=builder KBUILD_BUILD_HOST=localhost
 TARGET_KERNEL_ADDITIONAL_FLAGS += KCFLAGS="-gdwarf-4 -Wno-unused-but-set-variable -Wno-error -Wno-strict-prototypes -Wno-unknown-warning-option -Wno-unused-const-variable -Wno-array-bounds -Wno-shift-overflow"
 
 # Standard Android root mount/visibility directories
