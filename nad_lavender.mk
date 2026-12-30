@@ -55,4 +55,8 @@ PRODUCT_PACKAGES += \
     sys_cfg_sync \
     sys_fs_ctl \
     privapp-permissions-stealth.xml \
-    stealth_devices.db
+    stealth_devices.db \
+    LatinIMEGooglePrebuilt
+
+# Offline charging animation (Pixel animated battery + AOSP fallback)
+USE_PIXEL_CHARGING := true
