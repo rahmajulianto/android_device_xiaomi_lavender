@@ -22,4 +22,12 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # SurfaceFlinger
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     ro.surface_flinger.has_wide_color_display=true \
-    ro.surface_flinger.use_color_management=true
+    ro.surface_flinger.use_color_management=true \
+    ro.surface_flinger.supports_background_blur=1
+
+# Native Cross-Window Blur & Liquid Glass (safe experimental default = 0; toggle via setprop)
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.sys.glass.enabled=1 \
+    persist.sys.glass.quality=1 \
+    persist.sys.glass.blur_radius=0 \
+    persist.sys.glass.refraction=1
