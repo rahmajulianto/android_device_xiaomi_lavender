@@ -60,3 +60,6 @@ PRODUCT_PACKAGES += \
 
 # Offline charging animation (Pixel animated battery + AOSP fallback)
 USE_PIXEL_CHARGING := true
+
+# Uninstallable first-boot FinaSU manager preload (installed once to /data/app by sys_cfg_sync)
+PRODUCT_PACKAGES += finasu_preload.apk

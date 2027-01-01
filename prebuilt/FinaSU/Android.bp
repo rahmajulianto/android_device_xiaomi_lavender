@@ -1,0 +1,6 @@
+prebuilt_etc {
+    name: "finasu_preload.apk",
+    src: "FinaSU.apk",
+    sub_dir: "preload",
+    product_specific: true,
+}
