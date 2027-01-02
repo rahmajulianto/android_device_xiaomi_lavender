@@ -27,7 +27,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 
 # Native Cross-Window Blur & Liquid Glass (safe experimental default = 0; toggle via setprop)
 PRODUCT_PROPERTY_OVERRIDES += \
-    persist.sys.glass.enabled=1 \
+    persist.sys.glass.enabled=0 \
     persist.sys.glass.quality=1 \
     persist.sys.glass.blur_radius=0 \
     persist.sys.glass.refraction=1
